@@ -31,5 +31,27 @@
         }
       ]
     }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.protolancer.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your Protolancer API key as a Bearer token.",
+          "value": "Bearer {api_key}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "api_key": {
+              "description": "API key from Settings → API keys. A protolancer_sbx_… key is safe for testing.",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
   ]
 }
