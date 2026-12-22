@@ -1,5 +1,6 @@
 # Protolancer MCP
 
+[![CI](https://github.com/protolancer/protolancer-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/protolancer/protolancer-mcp/actions/workflows/ci.yml)
 [![MCP](https://img.shields.io/badge/MCP-server-blue)](https://modelcontextprotocol.io)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-brightgreen?logo=node.js)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
