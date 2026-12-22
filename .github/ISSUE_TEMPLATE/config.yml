@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Protolancer platform
+    url: https://www.protolancer.com
+    about: Questions about the platform, account, or billing.
+  - name: Getting started
+    url: https://github.com/protolancer/protolancer-mcp/blob/main/docs/getting-started.md
+    about: Set up the MCP server and your first API key.
+  - name: Security vulnerability
+    url: https://github.com/protolancer/protolancer-mcp/security/advisories/new
+    about: Report privately — do not open a public issue.

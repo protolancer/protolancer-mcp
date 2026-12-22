@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "protolancer": {
+      "command": "node",
+      "args": ["/absolute/path/to/protolancer-mcp/mcp-server/index.mjs"],
+      "env": {
+        "PROTOLANCER_API_KEY": "protolancer_sbx_replace_me",
+        "PROTOLANCER_BASE_URL": "https://www.protolancer.com"
+      }
+    }
+  }
+}

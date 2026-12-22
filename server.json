@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.protolancer/protolancer-mcp",
+  "title": "Protolancer MCP",
+  "description": "Post a project brief, respond with a prototype and publish cases on Protolancer from your AI.",
+  "version": "0.6.0",
+  "repository": {
+    "url": "https://github.com/protolancer/protolancer-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "protolancer-mcp",
+      "version": "0.6.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "PROTOLANCER_API_KEY",
+          "description": "Your Protolancer API key (Settings → API keys). A protolancer_sbx_… key is safe for testing.",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "PROTOLANCER_BASE_URL",
+          "description": "Override the platform base URL.",
+          "isRequired": false,
+          "default": "https://www.protolancer.com"
+        }
+      ]
+    }
+  ]
+}

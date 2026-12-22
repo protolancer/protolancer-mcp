@@ -1,0 +1,32 @@
+{
+  "name": "protolancer-mcp",
+  "version": "0.6.0",
+  "description": "Post a project brief, respond with a prototype and publish cases on Protolancer from your AI.",
+  "author": {
+    "name": "Protolancer",
+    "url": "https://www.protolancer.com"
+  },
+  "homepage": "https://github.com/protolancer/protolancer-mcp",
+  "repository": "https://github.com/protolancer/protolancer-mcp",
+  "license": "MIT",
+  "keywords": [
+    "protolancer",
+    "mcp",
+    "claude",
+    "cursor",
+    "ai"
+  ],
+  "mcpServers": {
+    "protolancer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "protolancer-mcp"
+      ],
+      "env": {
+        "PROTOLANCER_API_KEY": "${PROTOLANCER_API_KEY}",
+        "PROTOLANCER_BASE_URL": "https://www.protolancer.com"
+      }
+    }
+  }
+}

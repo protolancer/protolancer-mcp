@@ -1,0 +1,22 @@
+{
+  "name": "protolancer",
+  "description": "Protolancer from your AI assistant: the MCP server and three skills.",
+  "owner": {
+    "name": "Protolancer",
+    "url": "https://github.com/protolancer"
+  },
+  "plugins": [
+    {
+      "name": "protolancer-mcp",
+      "source": "./",
+      "description": "Protolancer MCP server and three skills: publish a project, respond to one, publish a case.",
+      "version": "0.6.0",
+      "category": "development",
+      "keywords": [
+        "protolancer",
+        "mcp",
+        "ai"
+      ]
+    }
+  ]
+}

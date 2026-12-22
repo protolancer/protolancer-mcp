@@ -1,0 +1,58 @@
+{
+  "manifest_version": "0.2",
+  "name": "protolancer-mcp",
+  "display_name": "Protolancer MCP",
+  "version": "0.6.0",
+  "description": "Post a project brief, respond with a prototype and publish cases on Protolancer from your AI.",
+  "long_description": "MCP server for Protolancer, an informational online platform (SaaS) where clients post project briefs and builders answer with working prototypes. Publish a brief, respond, message the other party, publish portfolio cases and edit your profile. All rules are enforced by Protolancer. Use a sandbox key (protolancer_sbx_…) to test without saving anything.",
+  "author": {
+    "name": "Protolancer",
+    "url": "https://www.protolancer.com"
+  },
+  "homepage": "https://github.com/protolancer/protolancer-mcp",
+  "documentation": "https://github.com/protolancer/protolancer-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/protolancer/protolancer-mcp"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "protolancer",
+    "claude-code",
+    "claude-desktop",
+    "cursor",
+    "windsurf",
+    "ai-agents"
+  ],
+  "server": {
+    "type": "node",
+    "entry_point": "index.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/index.mjs"
+      ],
+      "env": {
+        "PROTOLANCER_API_KEY": "${user_config.protolancer_api_key}",
+        "PROTOLANCER_BASE_URL": "${user_config.protolancer_base_url}"
+      }
+    }
+  },
+  "user_config": {
+    "protolancer_api_key": {
+      "type": "string",
+      "title": "Protolancer API key",
+      "description": "From Settings → API keys. A protolancer_sbx_… key is safe for testing.",
+      "sensitive": true,
+      "required": true
+    },
+    "protolancer_base_url": {
+      "type": "string",
+      "title": "Base URL",
+      "description": "Override the platform base URL (self-hosted / testing).",
+      "default": "https://www.protolancer.com",
+      "required": false
+    }
+  }
+}

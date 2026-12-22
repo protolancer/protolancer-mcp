@@ -1,0 +1,30 @@
+# Smithery configuration — https://smithery.ai/docs
+# Local stdio server. Verify against Smithery's current docs when you submit;
+# note the server's dependencies live in mcp-server/package.json.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - protolancerApiKey
+    properties:
+      protolancerApiKey:
+        type: string
+        title: Protolancer API key
+        description: From Settings → API keys. A protolancer_sbx_… key is safe for testing.
+      protolancerBaseUrl:
+        type: string
+        title: Base URL
+        default: https://www.protolancer.com
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', 'protolancer-mcp'],
+      env: {
+        PROTOLANCER_API_KEY: config.protolancerApiKey,
+        PROTOLANCER_BASE_URL: config.protolancerBaseUrl || 'https://www.protolancer.com'
+      }
+    })
+exampleConfig:
+  protolancerApiKey: protolancer_sbx_xxxxxxxx
+  protolancerBaseUrl: https://www.protolancer.com
